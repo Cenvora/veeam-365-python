@@ -1,6 +1,6 @@
 <h1 align="center">
 <br>
-<img src="https://raw.githubusercontent.com/Cenvora/veeam-365/main/media/Veeam_logo_2024_RGB_main_20.png"
+<img src="https://raw.githubusercontent.com/Cenvora/veeam-365-python/main/media/Veeam_logo_2024_RGB_main_20.png"
      alt="Veeam Logo"
      height="100">
 <br>
@@ -70,7 +70,7 @@ This project is an independent, open source Python client for the Veeam Backup f
 ### From Source
 Clone the repository and install dependencies:
 ```sh
-git clone https://github.com/Cenvora/veeam-365.git
+git clone https://github.com/Cenvora/veeam-365-python.git
 cd veeam-365
 pip install -e .
 ```
