@@ -8,6 +8,9 @@
 Veeam Backup for Microsoft 365 Python API Wrapper
 </h1>
 
+> [!IMPORTANT]
+> **This repository is archived.** The SDK now lives in [Cenvora/veeam-365](https://github.com/Cenvora/veeam-365): one Rust core with Python and Go wrappers. The `veeam-365` package on PyPI is published from there from 1.0.0 on (`pip install -U veeam-365`); the 0.x releases came from this repository.
+
 <h4 align="center">
 Python package for interacting with the Veeam Backup for Microsoft 365 REST API
 </h4>
